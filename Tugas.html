@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Data Diri Mahasiswa Sistem Informasi</title>
+
+<!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS EKSTERNAL -->
+<link rel="stylesheet" href="Style.css">
+
+<!-- CSS INTERNAL -->
+<style>
+
+/* HEADER */
+header {
+    background: var(--langit);
+    padding: 25px;
+    border-bottom: 4px solid var(--biru);
+}
+
+header .wadah {
+    display: flex;
+    align-items: stretch;
+    gap: 18px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* FOTO PROFIL */
+#foto-profil {
+    box-sizing: border-box;
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    padding: 10px;
+    background: white;
+    border-radius: 12px;
+    border: 3px solid #6a5aad;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+}
+
+/* KOTAK NAMA DI SAMPING FOTO */
+header .wadah > div {
+    flex: 0 1 auto;
+    align-self: center;
+    padding: 14px 18px;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid #6a5aad;
+}
+
+header h1 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+header p {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0;
+}
+
+/* CONTAINER UTAMA */
+main.wadah {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* BAGIAN INFORMASI */
+.bagian {
+    margin-bottom: 30px;
+}
+
+.bagian h2 {
+    font-family: 'Lora', serif;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: var(--biru);
+}
+
+/* SUSUNAN KARTU MENYAMPING */
+.kumpulan-kartu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* KARTU */
+.kartu {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: 18px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.kartu h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: var(--biru);
+}
+
+.kartu p {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.kartu ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.label {
+    font-weight: 700;
+    color: var(--tinta);
+}
+
+blockquote {
+    margin-top: 12px;
+    padding: 10px;
+    border-left: 4px solid var(--biru);
+    background: #f0f6fc;
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    background: var(--tinta);
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: .95rem;
+}
+
+footer a {
+    color: #bcd7f0;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    header .wadah {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #foto-profil {
+        width: 100%;
+        height: 300px;
+    }
+    header h1 {
+        font-size: 1.2rem;
+    }
+    header p {
+        font-size: .85rem;
+    }
+    .kartu {
+        flex: 1 1 100%;
+    }
+}
+
+/* RESPONSIVE TABLET */
+@media (min-width: 601px) and (max-width: 900px) {
+    .kartu {
+        flex: 1 1 40%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER PROFIL -->
+<header>
+    <div class="wadah">
+        <img id="foto-profil" src="foto1.JPEG" alt="Foto Profil Tasya">
+        <div>
+            <h1>Tasya Aulia Putri</h1>
+            <!-- CSS INLINE -->
+            <p style="color:#2f5d8a;font-weight:600;">
+                Mahasiswa Program Studi Sistem Informasi
+            </p>
+        </div>
+    </div>
+</header>
+
+<main class="wadah">
+
+    <!-- A. DATA DIRI -->
+    <section class="bagian" id="data-diri">
+        <h2>A. Data Diri &amp; Latar Belakang</h2>
+        <div class="kumpulan-kartu">
+            <div class="kartu">
+                <h3>Identitas Diri</h3>
+                <p><span class="label">Nama lengkap:</span> Tasya Aulia Putri</p>
+                <p><span class="label">Nama panggilan:</span> Tasya</p>
+                <p><span class="label">Daerah asal:</span> Pasaman Barat, Sumatra Barat</p>
+                <p><span class="label">Tempat tinggal:</span> Sialang</p>
+            </div>
+            <div class="kartu">
+                <h3>Hobi dan Ketertarikan</h3>
+                <ul>
+                    <li>Nonton Film</li>
+                    <li>Mendengarkan musik</li>
+                    <li>Nyanyi</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- B. AKADEMIS -->
+    <section class="bagian" id="akademis">
+        <h2>B. Latar Belakang Akademis</h2>
+        <div class="kumpulan-kartu">
+            <article class="kartu">
+                <h3>Asal Sekolah</h3>
+                <p>SMA AL-ISTIQOMAH, jurusan IPS.</p>
+            </article>
+            <article class="kartu">
+                <h3>Alasan Memilih SI</h3>
+                <p>Saya tertarik pada pertemuan antara bisnis dan teknologi, dan ingin membantu organisasi mengelola data dengan lebih baik.</p>
+            </article>
+            <article class="kartu">
+                <h3>Pemahaman Awal</h3>
+                <p>Sistem Informasi mempelajari tentang pembuatan web, basis data, pemrograman, dan pengelolaan sistem untuk mendukung proses bisnis.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- C. EKSPEKTASI -->
+    <section class="bagian" id="ekspektasi">
+        <h2>C. Ekspektasi &amp; Gaya Belajar</h2>
+        <div class="kumpulan-kartu">
+            <div class="kartu">
+                <h3>Target Nilai/Capaian</h3>
+                <p>IPK 4,00 dan lulus tepat waktu.</p>
+            </div>
+            <div class="kartu">
+                <h3>Gaya Belajar</h3>
+                <p>Lebih paham praktik langsung dibanding teori.</p>
+            </div>
+            <div class="kartu">
+                <h3>Hal yang Dikhawatirkan</h3>
+                <p>Materi pemrograman yang sulit dan manajemen waktu antara kuliah dan kegiatan lain.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- D. MASA DEPAN -->
+    <section class="bagian" id="masa-depan">
+        <h2>D. Karakter &amp; Rencana Masa Depan</h2>
+        <div class="kumpulan-kartu">
+            <div class="kartu">
+                <h3>Cita-cita/Rencana Karier</h3>
+                <p>Menjadi system analyst atau data analyst di perusahaan teknologi.</p>
+            </div>
+            <div class="kartu">
+                <h3>Gambaran Diri</h3>
+                <p>Rasa ingin tahu tinggi, mau mencoba hal-hal baru.</p>
+                <blockquote>Belajar sedikit demi sedikit, asal konsisten.</blockquote>
+            </div>
+            <div class="kartu">
+                <h3>Kegiatan di Luar Kuliah</h3>
+                <ul>
+                    <li>Membantu orang tua</li>
+                    <li>Nongkrong</li>
+                    <li>Olahraga</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="wadah">
+        <address style="font-style:normal;margin-bottom:8px;">
+            Kontak:
+            <a href="mailto:tasyaauliaputriie@gmail.com">tasyaauliaputriie@gmail.com</a>
+            | Instagram @tsyaauliaputri_
+        </address>
+        <small>&copy; 2026 Tasya Aulia Putri. Semua hak dilindungi.</small>
+    </div>
+</footer>
+
+</body>
+</html>

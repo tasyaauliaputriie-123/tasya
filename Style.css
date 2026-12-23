@@ -1,0 +1,45 @@
+/* ===== CSS EKSTERNAL (style.css) ===== */
+:root{
+  --tinta:#130413;
+  --biru:#0f0b11;
+  --langit:#ceaec9;
+  --kertas:#ddc7dd;
+  --garis:#f10cd3;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  font-size:1.05rem;
+  line-height:1.65;
+  color:var(--tinta);
+  background:var(--kertas);
+}
+/* selector elemen */
+h1,h2,h3{font-family:"Lora",Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h2{font-size:1.5rem;color:var(--biru);border-bottom:2px solid var(--garis);padding-bottom:.3em}
+h3{font-size:1.1rem;margin-top:1.2em}
+p{max-width:65ch;margin:0 0 .8em}
+/* selector class */
+.wadah{max-width:900px;margin:0 auto;padding:0 1.2rem}
+.bagian{margin:2rem 0}
+.kartu{background:#dbb3d9;border:1px solid var(--garis);border-left:5px solid var(--biru);border-radius:6px;padding:1rem 1.3rem;margin-bottom:1rem}
+.label{font-weight:700;color:var(--biru)}
+/* selector id */
+#foto-profil{
+  width:170px;height:170px;object-fit:cover;
+  border-radius:50%;border:5px solid #fff;
+  box-shadow:0 0 0 2px var(--biru);
+}
+/* selector turunan, anak, dan atribut */
+.kartu ul{margin:.3em 0 0;padding-left:1.2em}
+.kartu > p:last-child{margin-bottom:0}
+a[href^="mailto"]{font-weight:700}
+a{color:var(--biru)}
+/* pseudo-class dan pseudo-element */
+a:hover,a:focus-visible{color:var(--tinta);text-decoration-thickness:3px}
+li:first-child{font-weight:600}
+h2::before{content:"\25A0\00a0";color:var(--biru);font-size:.7em}
+blockquote{margin:1rem 0;padding-left:1rem;border-left:3px solid var(--garis);font-style:italic}
+blockquote::first-letter{font-size:1.6em;font-weight:700}
+@media (max-width:600px){h1{font-size:1.7rem}#foto-profil{width:130px;height:130px}}
